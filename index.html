@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="id" class="cover-html">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Safety Sign Matters - Cover</title>
+
+  <!-- Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+  <!-- Core Stylesheet -->
+  <link rel="stylesheet" href="css/style.css?v=20261208">
+</head>
+<body class="cover-page">
+
+  <!-- ===================================================================
+       STANDALONE COVER / LANDING PAGE (Full Viewport, No Scroll)
+       =================================================================== -->
+  <section class="scene-view active cover-fullscreen" id="scene-s01">
+    <!-- Industrial backdrop image; the decorative SVG remains hidden by the cover styles. -->
+    <div class="s01-industrial-backdrop" aria-hidden="true">
+      <svg class="s01-bg-svg" viewBox="0 0 1440 810" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="s01-sky-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#101c35" />
+            <stop offset="45%" stop-color="#172944" />
+            <stop offset="100%" stop-color="#0a1222" />
+          </linearGradient>
+          <radialGradient id="s01-sun-flare" cx="18%" cy="38%" r="42%">
+            <stop offset="0%" stop-color="#fff4cc" stop-opacity="0.95" />
+            <stop offset="15%" stop-color="#ffc928" stop-opacity="0.75" />
+            <stop offset="35%" stop-color="#f47721" stop-opacity="0.45" />
+            <stop offset="65%" stop-color="#e96922" stop-opacity="0.15" />
+            <stop offset="100%" stop-color="#101c35" stop-opacity="0" />
+          </radialGradient>
+          <radialGradient id="s01-right-glow" cx="82%" cy="65%" r="45%">
+            <stop offset="0%" stop-color="#f47721" stop-opacity="0.35" />
+            <stop offset="40%" stop-color="#e96922" stop-opacity="0.12" />
+            <stop offset="100%" stop-color="#101c35" stop-opacity="0" />
+          </radialGradient>
+          <linearGradient id="s01-flare-streak" x1="0%" y1="0%" x2="100%" y2="0%">
+            <stop offset="0%" stop-color="#ffc928" stop-opacity="0" />
+            <stop offset="50%" stop-color="#ffffff" stop-opacity="0.85" />
+            <stop offset="100%" stop-color="#ffc928" stop-opacity="0" />
+          </linearGradient>
+        </defs>
+
+        <!-- Sky & Atmospheric Glow Layers -->
+        <rect width="1440" height="810" fill="url(#s01-sky-grad)" />
+        <rect width="1440" height="810" fill="url(#s01-sun-flare)" />
+        <rect width="1440" height="810" fill="url(#s01-right-glow)" />
+
+        <!-- Lens Flare Streak & Rings -->
+        <ellipse cx="260" cy="280" rx="360" ry="10" fill="url(#s01-flare-streak)" opacity="0.65" transform="rotate(-6 260 280)" />
+        <circle cx="260" cy="280" r="160" stroke="rgba(255, 201, 40, 0.22)" stroke-width="1.5" fill="none" />
+        <circle cx="260" cy="280" r="85" stroke="rgba(244, 119, 33, 0.35)" stroke-width="2" fill="none" />
+
+        <!-- Industrial Silhouettes (Refinery & Silos on Left) -->
+        <g class="s01-refinery-group" fill="#0d1829" opacity="0.95">
+          <rect x="55" y="180" width="36" height="630" rx="4" />
+          <ellipse cx="73" cy="180" rx="18" ry="12" />
+          <rect x="68" y="120" width="10" height="60" />
+          <line x1="88" y1="180" x2="88" y2="600" stroke="#172944" stroke-width="3" stroke-dasharray="8 6" />
+
+          <rect x="110" y="230" width="46" height="580" rx="5" />
+          <ellipse cx="133" cy="230" rx="23" ry="14" />
+          <rect x="127" y="170" width="12" height="60" />
+
+          <rect x="25" y="240" width="8" height="570" />
+          <rect x="95" y="260" width="8" height="550" />
+          <line x1="25" y1="280" x2="95" y2="280" stroke="#0d1829" stroke-width="5" />
+          <line x1="25" y1="340" x2="95" y2="340" stroke="#0d1829" stroke-width="5" />
+          <line x1="25" y1="400" x2="95" y2="400" stroke="#0d1829" stroke-width="5" />
+          <line x1="25" y1="280" x2="95" y2="340" stroke="#0d1829" stroke-width="4" />
+          <line x1="95" y1="280" x2="25" y2="340" stroke="#0d1829" stroke-width="4" />
+          <line x1="25" y1="340" x2="95" y2="400" stroke="#0d1829" stroke-width="4" />
+          <line x1="95" y1="340" x2="25" y2="400" stroke="#0d1829" stroke-width="4" />
+
+          <circle cx="210" cy="500" r="68" />
+          <rect x="175" y="555" width="8" height="255" />
+          <rect x="238" y="555" width="8" height="255" />
+
+          <path d="M 0,530 L 120,530 Q 145,530 145,555 L 145,630 Q 145,655 170,655 L 290,655" fill="none" stroke="#0d1829" stroke-width="22" stroke-linecap="round" />
+          <path d="M 0,470 L 80,470 Q 105,470 105,495 L 105,580 Q 105,605 130,605 L 260,605" fill="none" stroke="#0d1829" stroke-width="16" stroke-linecap="round" />
+          <path d="M 0,420 L 70,420 Q 90,420 90,400 L 90,360 Q 90,340 110,340 L 190,340" fill="none" stroke="#0d1829" stroke-width="14" stroke-linecap="round" />
+
+          <rect x="40" y="518" width="8" height="24" rx="2" fill="#172944" />
+          <rect x="180" y="643" width="8" height="24" rx="2" fill="#172944" />
+          <circle cx="145" cy="590" r="14" fill="#0d1829" stroke="#172944" stroke-width="4" />
+        </g>
+
+        <!-- Right Side Construction Crane -->
+        <g class="s01-crane-group" fill="#0d1829" stroke="#0d1829" opacity="0.9">
+          <rect x="1240" y="120" width="12" height="690" stroke="none" />
+          <rect x="1310" y="120" width="12" height="690" stroke="none" />
+          <line x1="1240" y1="160" x2="1310" y2="160" stroke-width="6" />
+          <line x1="1240" y1="220" x2="1310" y2="220" stroke-width="6" />
+          <line x1="1240" y1="280" x2="1310" y2="280" stroke-width="6" />
+          <line x1="1240" y1="340" x2="1310" y2="340" stroke-width="6" />
+          <line x1="1240" y1="400" x2="1310" y2="400" stroke-width="6" />
+          <line x1="1240" y1="460" x2="1310" y2="460" stroke-width="6" />
+          <line x1="1240" y1="160" x2="1310" y2="220" stroke-width="5" />
+          <line x1="1310" y1="160" x2="1240" y2="220" stroke-width="5" />
+          <line x1="1240" y1="220" x2="1310" y2="280" stroke-width="5" />
+          <line x1="1310" y1="220" x2="1240" y2="280" stroke-width="5" />
+          <line x1="1240" y1="280" x2="1310" y2="340" stroke-width="5" />
+          <line x1="1310" y1="280" x2="1240" y2="340" stroke-width="5" />
+          <line x1="1240" y1="340" x2="1310" y2="400" stroke-width="5" />
+          <line x1="1310" y1="340" x2="1240" y2="400" stroke-width="5" />
+
+          <rect x="850" y="115" width="590" height="14" stroke="none" />
+          <rect x="920" y="85" width="450" height="10" stroke="none" />
+          <line x1="920" y1="90" x2="920" y2="120" stroke-width="4" />
+          <line x1="1020" y1="90" x2="1020" y2="120" stroke-width="4" />
+          <line x1="1120" y1="90" x2="1120" y2="120" stroke-width="4" />
+          <line x1="1220" y1="90" x2="1220" y2="120" stroke-width="4" />
+          <line x1="920" y1="90" x2="1020" y2="120" stroke-width="3" />
+          <line x1="1020" y1="90" x2="1120" y2="120" stroke-width="3" />
+          <line x1="1120" y1="90" x2="1220" y2="120" stroke-width="3" />
+
+          <polygon points="1275,50 1255,115 1295,115" stroke="none" />
+          <line x1="1275" y1="50" x2="900" y2="115" stroke-width="3" stroke-dasharray="6 3" />
+          <line x1="1275" y1="50" x2="1390" y2="115" stroke-width="3" />
+
+          <rect x="1225" y="130" width="35" height="40" rx="3" stroke="none" fill="#172944" />
+          <rect x="1340" y="115" width="60" height="42" rx="4" stroke="none" fill="#0d1829" />
+        </g>
+      </svg>
+
+      <!-- Top-Right Diagonal Hazard Warning Tape -->
+      <div class="s01-hazard-tape tape-top-right"></div>
+
+      <!-- Bottom-Left Double Diagonal Hazard Warning Tapes -->
+      <div class="s01-hazard-tape tape-bottom-left-1"></div>
+      <div class="s01-hazard-tape tape-bottom-left-2"></div>
+
+      <!-- Ambient Floating Luminous Embers -->
+      <div class="s01-embers-field">
+        <span class="ember e1"></span>
+        <span class="ember e2"></span>
+        <span class="ember e3"></span>
+        <span class="ember e4"></span>
+        <span class="ember e5"></span>
+        <span class="ember e6"></span>
+        <span class="ember e7"></span>
+        <span class="ember e8"></span>
+      </div>
+    </div>
+
+    <div class="s01-mascot-container">
+      <img src="assets/pak_bima_cover.png" alt="" class="s01-mascot-3d-img">
+      <div class="s01-host-greeting">
+        <span class="s01-greeting-wave" aria-hidden="true">👋</span>
+        <div>
+          <strong>Halo, saya Pak Bima!</strong>
+          <p>Siap menemani inspeksi keselamatanmu?</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main landing content -->
+    <div class="s01-hero-wrapper">
+      <div class="s01-hero-panel">
+        <!-- Left Content Column -->
+        <div class="s01-hero-content">
+          <p class="s01-kicker">Pelatihan keselamatan kerja</p>
+          <h1 class="s01-title">
+            <span class="s01-title-safety">SAFETY</span>
+            <span class="s01-title-sign">SIGN MATTERS</span>
+          </h1>
+          <p class="s01-subtitle">
+            Pelatihan Identifikasi Rambu dan Pengambilan Keputusan Keselamatan bagi Pekerja Lapangan dan Industri
+          </p>
+
+          <div class="s01-cta-row">
+            <button class="btn-hero-cta" id="btn-start-inspection" type="button">
+              <span>Mulai Inspeksi</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+
+          <div class="s01-icons-row" aria-label="Contoh rambu keselamatan">
+            <div class="s01-icon-card" title="Rambu Larangan (ISO 7010 P002)"><span id="s01-icon-larangan"></span></div>
+            <div class="s01-icon-card" title="Rambu Peringatan (ISO 7010 W001)"><span id="s01-icon-peringatan"></span></div>
+            <div class="s01-icon-card" title="Rambu Wajib (ISO 7010 M014)"><span id="s01-icon-wajib"></span></div>
+            <div class="s01-icon-card" title="Rambu Evakuasi (ISO 7010 E001)"><span id="s01-icon-darurat"></span></div>
+            <div class="s01-icon-card" title="Alat Pemadam Api (ISO 7010 F001)"><span id="s01-icon-apar"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Cover Scripts -->
+  <script src="js/audio.js?v=20261207"></script>
+  <script src="js/icons.js?v=20261202"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      if (typeof GraphicAssets !== "undefined") {
+        const s01Larangan = document.getElementById("s01-icon-larangan");
+        const s01Peringatan = document.getElementById("s01-icon-peringatan");
+        const s01Wajib = document.getElementById("s01-icon-wajib");
+        const s01Darurat = document.getElementById("s01-icon-darurat");
+        const s01Apar = document.getElementById("s01-icon-apar");
+
+        if (s01Larangan) s01Larangan.innerHTML = GraphicAssets.getSignSVG("no-smoking", 34);
+        if (s01Peringatan) s01Peringatan.innerHTML = GraphicAssets.getSignSVG("warning", 34);
+        if (s01Wajib) s01Wajib.innerHTML = GraphicAssets.getSignSVG("mandatory", 34);
+        if (s01Darurat) s01Darurat.innerHTML = GraphicAssets.getSignSVG("exit", 34);
+        if (s01Apar) s01Apar.innerHTML = GraphicAssets.getSignSVG("extinguisher", 34);
+      }
+
+      const btnStart = document.getElementById("btn-start-inspection");
+      if (btnStart) {
+        btnStart.addEventListener("click", () => {
+          if (window.audioEngine && typeof window.audioEngine.playClick === "function") {
+            window.audioEngine.playClick();
+          }
+          sessionStorage.setItem("safety_sign_cover_started", "true");
+          window.location.href = "denah.html";
+        });
+      }
+    });
+  </script>
+</body>
+</html>
